@@ -1,0 +1,122 @@
+/* Theme-specific styles */
+
+/* Theme Toggle Button */
+.theme-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.25rem;
+    padding: 0.5rem;
+    border-radius: 9999px;
+    transition: background-color 0.2s;
+}
+
+.theme-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Dark theme specific overrides */
+.dark-theme .card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+}
+
+.dark-theme input,
+.dark-theme select,
+.dark-theme textarea {
+    background-color: #334155;
+    color: #f1f5f9;
+    border-color: #475569;
+}
+
+.dark-theme input:focus,
+.dark-theme select:focus,
+.dark-theme textarea:focus {
+    border-color: #0ea5e9;
+}
+
+.dark-theme table {
+    background-color: #1e293b;
+}
+
+.dark-theme th {
+    background-color: #334155;
+    color: #f1f5f9;
+}
+
+.dark-theme td {
+    color: #94a3b8;
+}
+
+.dark-theme .alert-success {
+    background-color: #064e3b;
+    color: #a7f3d0;
+}
+
+.dark-theme .alert-error {
+    background-color: #7f1d1d;
+    color: #fecaca;
+}
+
+.dark-theme .alert-warning {
+    background-color: #78350f;
+    color: #fde68a;
+}
+
+.dark-theme .alert-info {
+    background-color: #082f49;
+    color: #bae6fd;
+}
+
+.dark-theme .badge-emergency {
+    background-color: #7f1d1d;
+    color: #fecaca;
+}
+
+.dark-theme .badge-urgent {
+    background-color: #78350f;
+    color: #fde68a;
+}
+
+.dark-theme .badge-normal {
+    background-color: #064e3b;
+    color: #a7f3d0;
+}
+
+/* Theme transition */
+.theme-transition {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Dark theme scrollbar */
+.dark-theme ::-webkit-scrollbar-track {
+    background: #1e293b;
+}
+
+.dark-theme ::-webkit-scrollbar-thumb {
+    background: #475569;
+}
+
+.dark-theme ::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+}
